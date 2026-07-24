@@ -34,4 +34,4 @@ Currently working on easy.bots and NRW Settings.
 - API Development
 - Web Development
 
-![](https://komarev.com/ghpvc/?username=DEINNAME&color=blueviolet)
+![](https://komarev.com/ghpvc/?username=DEINNAME&color=blue)
