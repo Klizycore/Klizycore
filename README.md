@@ -34,8 +34,4 @@ Currently working on easy.bots and NRW Settings.
 - API Development
 - Web Development
 
-![Stats](https://github-readme-stats.vercel.app/api?username=DEINNAME&show_icons=true&theme=tokyonight)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DEINNAME&layout=compact&theme=tokyonight)
-
 ![](https://komarev.com/ghpvc/?username=DEINNAME&color=blueviolet)
